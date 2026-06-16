@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2024-2025 PixelOS
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+
+    <!-- Maximum horizontal offset of statusbar for burn-in protection -->
+    <dimen name="status_bar_offset_max_x">4dp</dimen>
+
+    <!-- Maximum vertical offset of statusbar for burn-in protection -->
+    <dimen name="status_bar_offset_max_y">4dp</dimen>
+
+    <!-- HD calling icon -->
+    <dimen name="signal_icon_viewport_size">24dp</dimen>
+
+    <!-- Biometric view -->
+    <dimen name="biometric_indicator_above_margin_bottom">8dp</dimen>
+
+    <!-- Weather -->  
+    <dimen name="weather_image_max_size">24dp</dimen>
+    <dimen name="weather_humidity_margin_start">16dp</dimen>
+
+    <!-- Lockscreen clock -->
+    <dimen name="custom_clock_frame_margin_top">0dp</dimen>
+
+    <!-- Progress chip -->
+    <dimen name="ongoing_action_chip_width">70dp</dimen>
+    <dimen name="ongoing_action_chip_height">18sp</dimen>
+    <dimen name="ongoing_action_icon_size">10sp</dimen>
+    <dimen name="ongoing_action_progress_height">10sp</dimen>
+    <dimen name="ongoing_action_padding">4sp</dimen>
+    <dimen name="ongoing_action_spacing">5dp</dimen>
+
+    <!-- Progress dimens -->
+    <dimen name="ongoing_action_chip_compact_size">28dp</dimen>
+    <dimen name="ongoing_action_icon_compact_size">16dp</dimen>
+
+    <!-- Now Playing spacing values -->
+    <dimen name="nowplaying_icon_padding_compact">8dp</dimen>
+    <dimen name="nowplaying_icon_padding_normal">16dp</dimen>
+    <dimen name="nowplaying_title_artist_gap">6dp</dimen>
+
+    <!-- FPS Info tile -->
+    <dimen name="fps_info_text_padding">4dp</dimen>
+</resources>
